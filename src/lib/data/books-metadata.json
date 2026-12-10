@@ -53,6 +53,15 @@
       "description": "Database systems Bible and also resource for CS564 - Database Management Systems",
       "githubPath": "Development/Tech Books/Database System Concepts",
       "width": "65px"
+    },
+    "crafting-interpreters": {
+      "title": "Crafting Interpreters",
+      "author": "Robert Nystrom",
+      "spineColor": "#EDE8D0",
+      "textColor": "#6395EE",
+      "description": "For learning about compilers/programming languages since I couldn't fit that class in my schedule",
+      "githubPath": "Development/Tech Books/Crafting Interpreters",
+      "width": "65px"
     }
 	}
 }
