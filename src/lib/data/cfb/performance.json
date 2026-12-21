@@ -2,18 +2,18 @@
  "season": 2026,
  "season_to_date": {
   "overall": {
-   "wins": 317,
-   "losses": 340,
+   "wins": 320,
+   "losses": 346,
    "pushes": 11,
-   "n": 668,
-   "win_rate": 0.4824961948249619
+   "n": 677,
+   "win_rate": 0.4804804804804805
   },
   "good": {
    "wins": 7,
-   "losses": 13,
+   "losses": 14,
    "pushes": 1,
-   "n": 21,
-   "win_rate": 0.35
+   "n": 22,
+   "win_rate": 0.3333333333333333
   },
   "great": {
    "wins": 0,
@@ -31,21 +31,22 @@
   }
  },
  "last_week": {
-  "week": 14,
+  "week": 16,
+  "postseason": true,
   "records": {
    "overall": {
-    "wins": 5,
-    "losses": 2,
+    "wins": 2,
+    "losses": 6,
     "pushes": 0,
-    "n": 7,
-    "win_rate": 0.7142857142857143
+    "n": 8,
+    "win_rate": 0.25
    },
    "good": {
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "pushes": 0,
-    "n": 0,
-    "win_rate": null
+    "n": 1,
+    "win_rate": 0.0
    },
    "great": {
     "wins": 0,
@@ -63,5 +64,5 @@
    }
   }
  },
- "generated_at": "2026-12-15T06:25:26.636492+00:00"
+ "generated_at": "2026-12-21T03:39:21.348550+00:00"
 }
