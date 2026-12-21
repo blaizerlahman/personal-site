@@ -31,7 +31,7 @@
   interface Performance {
     season: number | null;
     season_to_date: Records | null;
-    last_week: { week: number; records: Records } | null;
+    last_week: { week: number; postseason?: boolean; records: Records } | null;
   }
 
   // teams
@@ -227,7 +227,9 @@
           {/if}
           {#if perf.last_week}
             <div class="rounded-lg border border-slate-700/50 bg-slate-800/50 p-5">
-              <h3 class="mb-3 font-bold text-violet-300">Week {perf.last_week.week}</h3>
+              <h3 class="mb-3 font-bold text-violet-300">
+                {perf.last_week.postseason ? "Postseason" : `Week ${perf.last_week.week}`}
+              </h3>
               <dl class="space-y-2 text-sm">
                 {#each TIERS as t}
                   <div class="flex justify-between gap-4">
